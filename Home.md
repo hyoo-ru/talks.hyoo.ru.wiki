@@ -1,0 +1,1 @@
+- [Messengers comparison](https://docs.google.com/spreadsheets/d/116MpTXfga_f8N0tLSY_Glt_fd4GIag9T5-P_mag7RlQ/edit#gid=0)
